@@ -1,0 +1,41 @@
+nav  a{
+    color: red;
+}
+p + h3{
+    text-decoration: underline;
+}
+div > input{
+    background-color: aqua;
+}
+nav > a{
+    color: blueviolet;
+}
+p > a{
+    color: darkgoldenrod;
+}
+input[type="text"]{
+    color: green;
+}
+input[type="password"]{
+    color: blue;
+}
+a [class="follow"]{
+    color: blue;
+}
+p:active{
+    font-weight: bold;
+    color: green;
+    
+}
+input[type="radio"]:checked + label{
+    color: green;
+}
+div:nth-of-type(2n){
+    background-color: blanchedalmond;
+}
+h1::first-letter{
+    color: blue;
+}
+p::selection{
+    background-color: chartreuse;
+}

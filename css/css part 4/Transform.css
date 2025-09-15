@@ -1,0 +1,72 @@
+/* opacity property */
+#opacity{
+
+    height: 200px;
+    width: 200px;
+    color: balck;
+    background-color: rgba(201, 91, 137,0.9 );
+    opacity: 01;
+    margin:0 auto;
+    transition: margin-top 2s ease-in 0.2s;
+  
+}
+   /* transition prperty */
+#opacity:hover{
+   margin-top: 200px;
+    background-color: blue;
+}
+
+/* transition for ratate */
+
+#section{
+    margin-top: 100px;
+}
+
+div{
+
+     height: 50px;
+    width: 200px;
+    margin-top: 50px;
+    text-align: center;
+    color: balck;
+    background-color: rgba(10, 238, 13, 0.9);
+}
+div:nth-of-type(2n){
+    background-color: rgb(240, 220, 9);
+}
+#one{
+    transform: rotate(-45deg);
+}
+
+/* scale property */
+#two{
+    transform: scale(2);  
+}
+
+/* translate property */
+#three{
+    /* transform: translatex(400px); */
+    transform:translatey(30px);
+}
+
+/* skew property */
+#four{
+    transform:skew(40deg)
+}
+#shadowbox{
+    background-color: darkcyan;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    transform: translatex(200px);
+    box-shadow: 6px 7px 10px black;
+}
+#image{
+    margin-top: 20px;
+    margin-left: 200px;
+    margin-bottom: 30px;
+    height: 500px;
+    width: 700px;
+    background-image: url(image.png);
+    background-size: contain ;
+}
+

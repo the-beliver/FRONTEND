@@ -1,0 +1,20 @@
+#container{
+
+    height: 50px;
+    width: 900px;
+    background-color: pink;
+    border: 2px solid rgb(65, 181, 160);
+    border-radius: 10px 10px 10px 10px;
+    display: flex;
+   
+
+}
+
+#container div{
+
+    height: 50px;
+    width: 80px;
+    font-size: 24px;
+    transform: translate(4px, 10px);
+
+}

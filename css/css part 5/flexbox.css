@@ -1,0 +1,38 @@
+#container{
+    
+    height: 400px;
+    width: 80%;
+    margin: 10px auto;
+    border: 2px solid black;
+    display:flex;
+    /* direction of child in container  */
+    /* 1.row  2.row-reverse  3.column  4.column-reverse */
+    flex-direction: row;
+    /* justify-content are use to box spacing in main axis */
+    /* 1.flex-start 2.flex-end 3.center 4.space-between 5.space-around 6.space-evenly   */
+    justify-content: flex-start;
+    /* flex wrap is the property that force to get multiple main axis if space is not available */
+    /* 1.wrap 2.wrap-reverse 3.nowrap*/
+    flex-wrap: wrap ;
+    /* align-items are property distribute item along to cross axix*/
+    /* 1.flex-start 2.flex-end 3.center 4.baseline */
+    align-items: baseline;
+    /* align-content distribute the space between the content in flexbox cross axis*/
+    /* 1.flex-start 2.flex-end 3.center 4. space-between 5.evenly 6.baseline */
+    align-content: space-evenly;
+    
+
+
+}
+
+h1{
+    text-align: center;
+}
+
+#container div{
+
+    color: white;
+    height: 50px;
+    width: 200px;
+    text-align: center;
+}

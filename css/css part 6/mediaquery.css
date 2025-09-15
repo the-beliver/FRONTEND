@@ -1,0 +1,42 @@
+
+div{
+    
+    height: 100px;
+    width: 200px;
+    background-color: rgb(63, 203, 79);
+    color: yellowgreen;
+}
+
+@media (width = 400px){
+
+    div{
+        background-color: rgb(172, 64, 33);
+    }
+    h1{
+        color: rgb(49, 172, 114);
+    }
+}
+
+@media(min-width:400px){
+
+    div{
+        background-color: rgb(66, 158, 40);
+        color: black;
+    }
+}
+@media(max-width:500px){
+
+    div{
+        background-color: rgb(149, 18, 13);
+    }
+}
+
+@media(orientation: landscape){
+
+    div{
+        background-color: olive;
+    }
+    h1{
+        color:rgba(130, 190, 110, 0.817);
+    }
+}
